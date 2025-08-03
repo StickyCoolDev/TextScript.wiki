@@ -10,8 +10,9 @@ TextScript provides a set of simple logging macros to help with debugging and pr
 Getting Started
 1. Include the Engine
 To use the engine, you need to include the main header file:
+```cpp
 #include "TextScript.h"
-
+```
 2. Create Your Game Class
 Create a new class that inherits from TextScript::Application. This class will contain your game's specific logic.
 sandbox.h:
