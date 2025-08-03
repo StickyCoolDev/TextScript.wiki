@@ -1,4 +1,4 @@
-# Introduction
+
 TextScript is a lightweight, cross-platform terminal game engine designed for rapid prototyping and development of text-based games. Built on C++, it provides a simple and intuitive API for handling game loops, user input, and rendering text to the console. The engine is perfect for developers who want to focus on game logic without the complexities of graphics rendering.
 Core Concepts
 Application
@@ -70,7 +70,7 @@ void OnUpdate() override {
     }
 }
 ```
-## CMake Setup
+# CMake Setup
 To build your project with CMake, you'll need a CMakeLists.txt file. The engine assumes a specific directory structure where the Engine source code is located in a subdirectory.
 Here is a basic CMakeLists.txt file to get you started:
 ```cmake
